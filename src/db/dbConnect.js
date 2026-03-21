@@ -5,11 +5,13 @@ const mongoose = require("mongoose")
 async function dbConnect(){
     try {
         await mongoose.connect("mongodb+srv://ytBackend:X4yFRnGsLziKawnA@yt-complete-backend.flly8lj.mongodb.net/hally")
-        console.log("Databse Connected Successfully")
+        
     }
     catch {
         return "Db Connection Error !!"
     }
+    
+    console.log("Databse Connected Successfully")
 }
 
 module.exports = dbConnect
