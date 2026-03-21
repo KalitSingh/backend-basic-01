@@ -2,7 +2,7 @@ const mongoose = require("mongoose")
 
 
 // note details a note would have = {title, description}
-const noteSchema = mongoose.Schema({
+const noteSchema = new mongoose.Schema({
     title: String,
     description: String
 })
