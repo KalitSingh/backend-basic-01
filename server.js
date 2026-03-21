@@ -1,8 +1,7 @@
-const express = require("express") 
+const app = require("./src/index") 
 const dbConnect = require("./src/db/dbConnect")
 
 
-const app = express() 
 dbConnect()
 
 
